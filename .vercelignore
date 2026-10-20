@@ -1,0 +1,11 @@
+# Never upload local secrets, editor history or native build output to Vercel.
+.env
+.env.*
+!.env.example
+!.env.android
+.history
+android
+node_modules
+_local
+docs
+release

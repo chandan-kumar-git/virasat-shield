@@ -1,0 +1,17 @@
+node_modules
+dist
+*.log
+
+# Secrets: real keys live only in .env (local) and Vercel settings
+.env
+.env.local
+.env.*.local
+.vercel
+.history
+
+# Build outputs: APKs are attached to GitHub Releases, not committed
+release/
+public/downloads/*.apk
+
+# Private working notes (stay on this machine)
+_local/

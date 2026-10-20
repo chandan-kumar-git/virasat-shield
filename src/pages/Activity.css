@@ -1,0 +1,41 @@
+.act-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+@media (min-width: 980px) {
+  .act-layout {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+}
+.act-panel {
+  padding: 18px 24px 12px;
+}
+.act-filters {
+  width: 100%;
+  margin-bottom: 8px;
+  /* One scrolling row; the fade at the edge shows there is more. */
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+  mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+}
+.act-filters button {
+  padding: 0 13px;
+}
+.act-filters button:last-child {
+  margin-right: 32px;
+}
+.act-aside {
+  display: grid;
+  gap: 16px;
+}
+.act-note {
+  padding: 24px;
+}
+.act-note h2 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+.act-note p {
+  font-weight: 500;
+}

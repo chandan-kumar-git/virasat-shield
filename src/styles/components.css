@@ -1,0 +1,448 @@
+/* ---------- Buttons ---------- */
+.btn {
+  --btn-bg: var(--surface);
+  --btn-fg: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  box-shadow: var(--clay-sm);
+  transition: transform 0.25s var(--ease-spring), box-shadow 0.25s var(--ease-out), background-color 0.2s;
+  white-space: nowrap;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+}
+.btn:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: var(--clay-pressed);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+.btn svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.btn-primary {
+  --btn-bg: var(--lav-deep);
+  --btn-fg: #fff;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.28), inset 0 -6px 12px rgba(30, 10, 90, 0.25), 0 14px 26px -12px rgba(106, 75, 212, 0.7);
+}
+:root[data-theme='dark'] .btn-primary {
+  --btn-fg: #140c2c;
+}
+.btn-ink {
+  --btn-bg: #221d2a;
+  --btn-fg: #fff;
+  box-shadow: 0 14px 26px -14px rgba(10, 6, 20, 0.6);
+}
+.btn-ghost {
+  --btn-bg: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--line-strong);
+}
+.btn-sm {
+  min-height: 42px;
+  padding: 0 18px;
+  font-size: 0.92rem;
+}
+.btn-round {
+  width: 48px;
+  min-height: 48px;
+  padding: 0;
+}
+
+/* ---------- Surfaces ---------- */
+.clay {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 120px), var(--surface);
+  border-radius: var(--r-lg);
+  box-shadow: var(--clay);
+}
+:root[data-theme='dark'] .clay {
+  background: var(--surface);
+}
+.clay-pad {
+  padding: clamp(20px, 3vw, 32px);
+}
+
+/* Coloured tool cards, lavender clay world */
+.tone {
+  border-radius: var(--r-lg);
+  background-image: radial-gradient(120% 90% at 15% 0%, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0) 60%);
+  box-shadow: inset 0 2px 1px rgba(255, 255, 255, 0.5), inset 0 -10px 22px rgba(0, 0, 0, 0.05), var(--tint-shadow);
+}
+.tone-orange { background: var(--orange); color: var(--orange-ink); }
+.tone-peri { background: var(--peri); color: var(--peri-ink); }
+.tone-pink { background: var(--pink); color: var(--pink-ink); }
+.tone-mint { background: var(--mint); color: var(--mint-ink); }
+.tone-lav { background: var(--lav); color: var(--lav-ink); }
+.tone-butter { background: var(--butter); color: var(--butter-ink); }
+.tone-coral { background: var(--coral); color: var(--coral-ink); }
+.tone-sky { background: var(--sky); color: var(--sky-ink); }
+
+/* ---------- Chips & badges ---------- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.chip svg {
+  width: 14px;
+  height: 14px;
+}
+.chip-on-tone {
+  background: rgba(255, 255, 255, 0.55);
+  color: inherit;
+}
+
+.level {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 30px;
+  padding: 0 12px 0 8px;
+  border-radius: var(--r-pill);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.level::before {
+  content: '';
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.25), inset 0 2px 2px rgba(255, 255, 255, 0.5);
+}
+.level-public { background: var(--public-soft); color: var(--public); }
+.level-community { background: var(--community-soft); color: var(--community); }
+.level-sacred { background: var(--sacred-soft); color: var(--sacred); }
+
+/* ---------- Form fields (login-card style: pill + circular icon) ---------- */
+.field {
+  display: grid;
+  gap: 8px;
+}
+.field-label {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--ink-2);
+}
+.field-hint {
+  font-size: 0.82rem;
+  color: var(--ink-3);
+}
+.input,
+.select,
+.textarea {
+  width: 100%;
+  min-height: 54px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  box-shadow: var(--clay-pressed);
+  font-size: 1rem;
+  transition: box-shadow 0.2s;
+}
+.textarea {
+  border-radius: var(--r-md);
+  padding: 16px 20px;
+  min-height: 120px;
+  resize: vertical;
+  line-height: 1.5;
+}
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--ink-3);
+}
+.input:focus-visible,
+.select:focus-visible,
+.textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--clay-pressed), 0 0 0 3px var(--lav-deep);
+}
+.select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236a4bd4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 20px center;
+  padding-right: 48px;
+}
+
+.icon-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.icon-field .icon-bubble {
+  position: absolute;
+  left: 4px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--lav);
+  color: #fff;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.45), inset 0 -4px 8px rgba(60, 30, 140, 0.25);
+  pointer-events: none;
+}
+.icon-field .icon-bubble svg {
+  width: 20px;
+  height: 20px;
+}
+.icon-field .input {
+  padding-left: 62px;
+}
+
+/* ---------- Check pills ---------- */
+.check-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 16px 0 8px;
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+.check-pill input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.check-pill .box {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  box-shadow: var(--clay-pressed);
+  color: transparent;
+  transition: background-color 0.2s, color 0.2s, transform 0.3s var(--ease-spring);
+}
+.check-pill .box svg {
+  width: 16px;
+  height: 16px;
+}
+.check-pill:has(input:checked) {
+  background: var(--lav-soft);
+}
+.check-pill:has(input:checked) .box {
+  background: var(--lav-deep);
+  color: #fff;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35);
+  transform: scale(1.05);
+}
+.check-pill:has(input:focus-visible) {
+  outline: 3px solid var(--lav-deep);
+  outline-offset: 2px;
+}
+
+/* ---------- Segmented control ---------- */
+.segmented {
+  display: inline-flex;
+  padding: 5px;
+  gap: 4px;
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  box-shadow: var(--clay-pressed);
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.segmented button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--ink-2);
+  white-space: nowrap;
+  transition: background-color 0.2s, color 0.2s;
+}
+.segmented button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+/* ---------- Page header ---------- */
+.page {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 8px var(--gutter) calc(var(--dock-h) + 64px);
+}
+.page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px 32px;
+  margin: 12px 0 32px;
+}
+.page-title {
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+}
+.page-lede {
+  max-width: 58ch;
+  margin-top: 14px;
+  color: var(--ink-2);
+  font-size: 1.08rem;
+}
+.section-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: 16px;
+}
+
+/* ---------- Demo notice ---------- */
+.notice {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 18px;
+  border-radius: var(--r-md);
+  background: var(--butter);
+  color: var(--butter-ink);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.notice svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+}
+
+/* ---------- Progress bar ---------- */
+.bar {
+  height: 10px;
+  border-radius: 99px;
+  background: rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+.bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  width: 100%;
+  background: currentColor;
+  transform-origin: left;
+  transition: transform 0.6s var(--ease-out);
+}
+
+/* ---------- Spinner ---------- */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 3px solid currentColor;
+  border-right-color: transparent;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Two-column tool layout ---------- */
+.tool-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+@media (min-width: 960px) {
+  .tool-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  }
+}
+
+.empty {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 14px;
+  padding: 40px 24px;
+  color: var(--ink-2);
+}
+.empty svg.clay-icon {
+  width: 96px;
+  height: 96px;
+}
+
+/* ---------- Tool page header ---------- */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: var(--ink-2);
+}
+.back-link svg {
+  width: 18px;
+  height: 18px;
+}
+.back-link:hover {
+  color: var(--ink);
+}
+.tool-head {
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.tool-head-icon {
+  flex: none;
+  filter: drop-shadow(0 16px 20px rgba(60, 36, 130, 0.18));
+}
+@media (max-width: 640px) {
+  .tool-head-icon {
+    display: none;
+  }
+}
+
+:root[data-theme='dark'] .btn-ink {
+  --btn-bg: #f3effa;
+  --btn-fg: #1b1722;
+}
+
+/* Dark mode: fields sit one step lighter than their card, with a faint rim, so they still read as clay pills. */
+:root[data-theme='dark'] .input,
+:root[data-theme='dark'] .select,
+:root[data-theme='dark'] .textarea {
+  background-color: #34303f;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1), inset 0 3px 8px rgba(0, 0, 0, 0.35);
+}

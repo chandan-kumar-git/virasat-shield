@@ -1,0 +1,113 @@
+:root {
+  /* Lavender clay world */
+  --bg: #ece6fb;
+  --bg-deep: #ddd2f7;
+  --surface: #fffdfb;
+  --surface-2: #f6f1ea;
+  --surface-3: #efe8de;
+  --ink: #1b1722;
+  --ink-2: #4a4357;
+  --ink-3: #6b6479;
+  --line: rgba(40, 24, 80, 0.1);
+  --line-strong: rgba(40, 24, 80, 0.18);
+
+  --lav: #b9a2f2;
+  --lav-soft: #e5dbff;
+  --lav-deep: #6a4bd4;
+  --lav-ink: #2a1a5e;
+  --orange: #ffb547;
+  --orange-ink: #4a2a00;
+  --peri: #96a5ff;
+  --peri-ink: #17205c;
+  --pink: #ff7cca;
+  --pink-ink: #4d0d33;
+  --mint: #8fdcc0;
+  --mint-ink: #0f3d2c;
+  --butter: #ffdd72;
+  --butter-ink: #4a3600;
+  --coral: #ff9585;
+  --coral-ink: #4f1209;
+  --sky: #9bd3ff;
+  --sky-ink: #0b3253;
+
+  /* Sensitivity */
+  --public: #1d6b3e;
+  --public-soft: #d7f3e1;
+  --community: #7a5000;
+  --community-soft: #ffefc2;
+  --sacred: #a3241d;
+  --sacred-soft: #ffdcd8;
+
+  /* Warm storybook world */
+  --warm-bg: #dcaa6d;
+  --warm-bg-deep: #cf9a5b;
+  --warm-cream: #fff8ec;
+  --warm-paper: #fbefdc;
+  --warm-brown: #8b4e3b;
+  --warm-deep: #5a2f23;
+  --warm-ink: #2b1710;
+  --warm-green: #4e9f57;
+  --warm-orange: #ee8a2e;
+
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Onest Variable', 'Onest', system-ui, sans-serif;
+
+  --r-xs: 10px;
+  --r-sm: 16px;
+  --r-md: 24px;
+  --r-lg: 34px;
+  --r-xl: 44px;
+  --r-pill: 999px;
+
+  --clay: inset 0 2px 1px rgba(255, 255, 255, 0.9), inset 0 -8px 18px rgba(110, 80, 190, 0.05),
+    0 24px 48px -24px rgba(70, 44, 150, 0.28), 0 6px 16px -8px rgba(70, 44, 150, 0.1);
+  --clay-sm: inset 0 1.5px 1px rgba(255, 255, 255, 0.9), inset 0 -4px 10px rgba(110, 80, 190, 0.05),
+    0 12px 24px -14px rgba(70, 44, 150, 0.3);
+  --clay-pressed: inset 0 3px 10px rgba(70, 44, 150, 0.12), inset 0 -1px 0 rgba(255, 255, 255, 0.7);
+  --tint-shadow: 0 26px 44px -26px rgba(70, 44, 150, 0.42), 0 6px 14px -8px rgba(70, 44, 150, 0.12);
+  --outline: rgba(21, 18, 26, 0.42);
+  --glass: rgba(255, 253, 251, 0.62);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --gutter: clamp(16px, 4vw, 40px);
+  --dock-h: 76px;
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0f0d13;
+  --bg-deep: #08070b;
+  --surface: #1d1a23;
+  --surface-2: #26222e;
+  --surface-3: #312c3b;
+  --ink: #f6f3fb;
+  --ink-2: #cfc8dc;
+  --ink-3: #a9a1b8;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --lav-soft: #3a2f5c;
+  --lav-deep: #a68cf7;
+  --public-soft: #173826;
+  --community-soft: #3d2f0b;
+  --sacred-soft: #45181a;
+  --public: #6fd69a;
+  --community: #f5c45a;
+  --sacred: #ff8a80;
+
+  --warm-bg: #3a2219;
+  --warm-bg-deep: #2c1912;
+  --warm-cream: #4a2c21;
+  --warm-paper: #573427;
+  --warm-ink: #fbefdc;
+
+  --clay: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 18px 36px -18px rgba(0, 0, 0, 0.7), 0 4px 10px -4px rgba(0, 0, 0, 0.5);
+  --clay-sm: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 8px 18px -10px rgba(0, 0, 0, 0.7);
+  --clay-pressed: inset 0 3px 8px rgba(0, 0, 0, 0.5);
+  --tint-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.8);
+  --outline: rgba(255, 255, 255, 0.38);
+  --glass: rgba(29, 26, 35, 0.6);
+  color-scheme: dark;
+}

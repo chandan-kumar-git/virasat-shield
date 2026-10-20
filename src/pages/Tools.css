@@ -1,0 +1,71 @@
+.tools-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+@media (min-width: 760px) {
+  .tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1080px) {
+  .tools-grid {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+  .tool-card[data-big='true'] {
+    grid-row: span 2;
+  }
+  .tool-card:last-child {
+    grid-column: 2 / span 2;
+  }
+}
+.tool-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 280px;
+  padding: 24px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 0.35s var(--ease-spring);
+}
+.tool-card:hover {
+  transform: translateY(-5px);
+}
+.tool-card .chip {
+  align-self: flex-start;
+}
+.tool-art {
+  align-self: flex-end;
+  margin: -34px 4px -6px 0;
+  transition: transform 0.5s var(--ease-spring);
+}
+.tool-card:hover .tool-art {
+  transform: rotate(-10deg) scale(1.06);
+}
+.tool-copy {
+  margin-top: auto;
+}
+.tool-card .chip {
+  margin-right: 40px;
+}
+.tool-card h2 {
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  max-width: 11ch;
+}
+.tool-card[data-big='true'] h2 {
+  font-size: clamp(2rem, 3.4vw, 3rem);
+}
+.tool-card p {
+  margin-top: 10px;
+  max-width: 40ch;
+  font-weight: 500;
+}
+.tool-arrow {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  width: 26px;
+  height: 26px;
+}

@@ -1,0 +1,25 @@
+.score-ring {
+  position: relative;
+}
+.score-ring-text {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+.score-ring-text strong {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 3rem;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.score-ring-text strong span {
+  font-size: 0.5em;
+}
+.score-ring-text small {
+  font-weight: 600;
+  color: var(--ink-3);
+}
+

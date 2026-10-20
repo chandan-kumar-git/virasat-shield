@@ -1,0 +1,14 @@
+{
+  // Vercel type-checks functions with the nearest tsconfig. Functions need no DOM or Vite types.
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": []
+  },
+  "include": ["./*.ts", "../server/*.ts"]
+}

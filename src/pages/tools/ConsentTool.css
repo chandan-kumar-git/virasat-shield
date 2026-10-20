@@ -1,0 +1,213 @@
+.consent-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+@media (min-width: 1100px) {
+  .consent-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .consent-preview-col {
+    position: sticky;
+    top: 16px;
+  }
+}
+.consent-form {
+  display: grid;
+  gap: 18px;
+}
+.consent-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 14px;
+}
+.consent-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.consent-fieldset legend {
+  margin-bottom: 8px;
+}
+.consent-uses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+/* Paper preview: authored at A4 width (794px) and scaled down to fit */
+.consent-paper-wrap {
+  border-radius: var(--r-md);
+  overflow: hidden;
+  box-shadow: var(--clay);
+}
+.consent-doc {
+  --paper-ink: #1d1820;
+  width: 794px;
+  min-height: 1123px;
+  padding: 56px 60px;
+  background: #fff;
+  color: var(--paper-ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  transform-origin: top left;
+}
+.doc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 24px;
+  margin-bottom: 28px;
+  border-radius: 22px;
+  background: #e5dbff;
+}
+.doc-head .logo-word span {
+  color: #6a4bd4;
+}
+.doc-head div {
+  display: grid;
+  text-align: right;
+}
+.doc-head strong {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+}
+.doc-head div span {
+  font-size: 12px;
+  color: #4a4357;
+}
+.doc-lead {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.doc-blank {
+  display: inline-block;
+  border-bottom: 1.5px solid #1d1820;
+  height: 1em;
+  vertical-align: baseline;
+}
+.doc-level {
+  display: grid;
+  gap: 2px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  margin-bottom: 22px;
+}
+.doc-level span {
+  font-size: 12px;
+  font-weight: 700;
+}
+.doc-level strong {
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+.doc-level small {
+  font-size: 13px;
+}
+.doc-level[data-level='public'] { background: #d7f3e1; color: #1d6b3e; }
+.doc-level[data-level='community'] { background: #ffefc2; color: #7a5000; }
+.doc-level[data-level='sacred'] { background: #ffdcd8; color: #9d241d; }
+.consent-doc .doc-h {
+  font-size: 17px;
+  margin: 18px 0 8px;
+  letter-spacing: -0.01em;
+}
+.doc-uses {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 18px;
+}
+.doc-uses li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+.doc-uses li em {
+  margin-left: auto;
+  font-style: normal;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b6479;
+}
+.doc-uses li[data-on='true'] em {
+  color: #1d6b3e;
+}
+.doc-uses li[data-on='false'] span:not(.doc-box) {
+  color: #6b6479;
+}
+.doc-box {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid #1d1820;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+}
+.doc-clause {
+  font-size: 14px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: #f6f1ea;
+}
+.doc-signs {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  gap: 28px 24px;
+  margin-top: 40px;
+}
+.doc-signs > div {
+  display: grid;
+  gap: 6px;
+}
+.doc-line {
+  display: block;
+  height: 30px;
+  border-bottom: 1.5px solid #1d1820;
+  font-weight: 600;
+  padding-top: 6px;
+}
+.doc-signs small {
+  font-size: 12px;
+  color: #4a4357;
+}
+.doc-thumb {
+  grid-row: span 1;
+  justify-items: center;
+}
+.doc-thumb span {
+  width: 90px;
+  height: 90px;
+  border: 1.5px dashed #8a8195;
+  border-radius: 18px;
+  margin-top: -50px;
+}
+.doc-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 36px;
+  padding-top: 14px;
+  border-top: 1px solid #e3dcd2;
+  font-size: 12px;
+  color: #4a4357;
+}

@@ -1,0 +1,330 @@
+.focus-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 240px;
+  padding: clamp(24px, 4vw, 40px);
+  padding-right: clamp(24px, 22vw, 260px);
+  border-radius: 40px;
+  background: var(--lav);
+  color: var(--lav-ink);
+  background-image:
+    radial-gradient(60% 90% at 0% 0%, rgba(255, 255, 255, 0.4), transparent 60%),
+    radial-gradient(40% 60% at 85% 110%, rgba(255, 124, 202, 0.35), transparent 70%);
+  box-shadow: inset 0 3px 1px rgba(255, 255, 255, 0.5), inset 0 -12px 26px rgba(60, 30, 140, 0.1), var(--tint-shadow);
+  overflow: hidden;
+  isolation: isolate;
+}
+.focus-copy h2 {
+  font-size: clamp(2.2rem, 5.4vw, 3.8rem);
+  line-height: 0.92;
+  max-width: 9ch;
+}
+.focus-pillar {
+  margin-top: 6px;
+  font-weight: 600;
+  font-size: 0.86rem;
+  opacity: 0.8;
+}
+.focus-item {
+  margin-top: 16px;
+  max-width: 44ch;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.focus-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+.focus-why {
+  --btn-bg: rgba(255, 255, 255, 0.55);
+  --btn-fg: var(--lav-ink);
+  box-shadow: none;
+}
+.focus-flower {
+  position: absolute;
+  right: -30px;
+  top: -30px;
+  width: clamp(130px, 24vw, 230px);
+  height: auto;
+  animation: spinslow 30s linear infinite;
+  filter: drop-shadow(0 18px 20px rgba(160, 80, 0, 0.3));
+}
+@keyframes spinslow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 560px) {
+  .focus-card {
+    padding-right: 24px;
+    padding-top: 110px;
+  }
+  .focus-flower {
+    width: 140px;
+    right: -20px;
+    top: -26px;
+  }
+}
+
+/* Day-strip from the design, as the eight guideline sections */
+.pillar-strip {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0 36px;
+  padding: 4px 2px 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+}
+.strip-pill {
+  flex: 1 0 auto;
+  min-width: 84px;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 14px 12px;
+  border-radius: 99px;
+  border: 1.5px solid var(--outline);
+  background: var(--glass);
+  text-decoration: none;
+  scroll-snap-align: start;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.25s var(--ease-spring);
+}
+.strip-pill:hover {
+  transform: translateY(-3px);
+  border-color: var(--ink);
+}
+.strip-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.strip-done {
+  position: absolute;
+  right: -8px;
+  bottom: -2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--mint);
+  color: var(--mint-ink);
+  box-shadow: 0 0 0 2px #221d2a;
+}
+.strip-done svg {
+  width: 12px;
+  height: 12px;
+  stroke-width: 3.5;
+}
+.strip-name {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.strip-count {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+.strip-pill[data-complete='true'] {
+  background: #221d2a;
+  border-color: #221d2a;
+  color: #fff;
+}
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+@media (min-width: 900px) {
+  .dash-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: start;
+  }
+}
+.dash-col {
+  display: grid;
+  gap: 20px;
+}
+.score-card {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 16px;
+  padding: 28px;
+  text-align: center;
+}
+.score-card .section-title {
+  margin: 0;
+  justify-self: start;
+}
+.score-meta {
+  color: var(--ink-2);
+  font-weight: 600;
+}
+.plan .section-title {
+  margin-bottom: 14px;
+}
+.plan-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  gap: 14px;
+}
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px;
+  min-height: 150px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 0.3s var(--ease-spring);
+}
+.plan-card:hover {
+  transform: translateY(-4px);
+}
+.plan-tall {
+  grid-row: span 2;
+  min-height: 320px;
+}
+.plan-wide {
+  grid-column: 1 / -1;
+  min-height: 130px;
+  padding-right: 120px;
+}
+.plan-kind {
+  font-size: 0.8rem;
+  font-weight: 700;
+  opacity: 0.85;
+}
+.plan-card strong {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  max-width: 10ch;
+}
+.plan-wide strong {
+  max-width: 16ch;
+}
+.plan-desc {
+  font-size: 0.9rem;
+  font-weight: 500;
+  max-width: 28ch;
+}
+.plan-art {
+  position: absolute;
+  right: -8px;
+  bottom: -6px;
+  transition: transform 0.5s var(--ease-spring);
+}
+.plan-card:hover .plan-art {
+  transform: rotate(-8deg) scale(1.06);
+}
+.plan-arrow {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 22px;
+  height: 22px;
+}
+.plan-mini {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 6px;
+  padding: 10px;
+  min-height: 72px;
+}
+.plan-mini a {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transition: transform 0.25s var(--ease-spring);
+}
+.plan-mini a:hover {
+  transform: scale(1.08);
+}
+.plan-more {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+@media (max-width: 520px) {
+  .plan-tall {
+    min-height: 280px;
+  }
+  .plan-tall .plan-art {
+    width: 84px;
+    height: 84px;
+  }
+  .plan-wide {
+    padding-right: 20px;
+  }
+  .plan-wide .plan-art {
+    display: none;
+  }
+}
+
+.recent {
+  padding: 24px 28px;
+}
+.recent-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.recent-head .section-title {
+  margin: 0;
+}
+
+.scan-teaser {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 48px 20px 16px;
+  text-decoration: none;
+  transition: transform 0.3s var(--ease-spring);
+}
+.scan-teaser:hover {
+  transform: translateY(-3px);
+}
+.scan-teaser .clay-icon {
+  flex: none;
+}
+.scan-teaser strong {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+}
+.scan-teaser span {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Tablet: score and scan side by side instead of one stretched card */
+@media (min-width: 600px) and (max-width: 899px) {
+  .dash-col:first-child {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+  .dash-col:first-child .scan-teaser {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+}

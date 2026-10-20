@@ -1,0 +1,146 @@
+.sens-form {
+  display: grid;
+  gap: 18px;
+}
+.sens-examples {
+  display: grid;
+  gap: 8px;
+}
+.sens-example-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sens-example {
+  border: 0;
+  min-height: 38px;
+  background: var(--lav-soft);
+  color: var(--lav-ink);
+  transition: transform 0.2s var(--ease-spring);
+}
+:root[data-theme='dark'] .sens-example {
+  color: var(--ink);
+}
+.sens-example:hover {
+  transform: translateY(-2px);
+}
+.sens-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.form-error {
+  padding: 10px 16px;
+  border-radius: 16px;
+  background: var(--sacred-soft);
+  color: var(--sacred);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.sens-loading {
+  display: grid;
+  gap: 14px;
+  padding: 32px;
+}
+.sens-loading p {
+  color: var(--ink-3);
+  font-weight: 500;
+}
+.sens-skel {
+  height: 18px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--surface-2) 0%, var(--lav-soft) 50%, var(--surface-2) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.3s linear infinite;
+}
+.sens-skel.big {
+  height: 64px;
+  width: 70%;
+  border-radius: 24px;
+}
+.sens-skel.short {
+  width: 50%;
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.sens-card {
+  --card: var(--surface);
+  display: grid;
+  gap: 18px;
+  padding: clamp(22px, 3vw, 32px);
+  border-radius: var(--r-lg);
+  background: var(--card);
+  box-shadow: var(--clay);
+}
+.sens-card-head {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 18px;
+  margin: -6px -6px 0;
+  border-radius: 26px;
+}
+.level-card-public .sens-card-head { background: var(--public-soft); color: var(--public); }
+.level-card-community .sens-card-head { background: var(--community-soft); color: var(--community); }
+.level-card-sacred .sens-card-head { background: var(--sacred-soft); color: var(--sacred); }
+.sens-card-head .clay-icon {
+  flex: none;
+}
+.sens-card-head h2 {
+  font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+}
+.sens-conf {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.sens-conf .bar {
+  width: 120px;
+  background: rgba(0, 0, 0, 0.1);
+}
+.sens-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+.sens-card h3 svg {
+  width: 20px;
+  height: 20px;
+  color: var(--lav-deep);
+}
+.sens-card ul,
+.sens-card ol {
+  margin: 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 6px;
+}
+.sens-card li {
+  padding-left: 4px;
+}
+.sens-card li::marker {
+  font-weight: 800;
+  color: var(--lav-deep);
+}
+.sens-card code {
+  font-size: 0.85em;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.6);
+}
+.sens-foot {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 0.84rem;
+}
