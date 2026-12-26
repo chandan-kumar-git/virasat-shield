@@ -1,5 +1,3 @@
-import type { ClayIconName } from '../components/ClayIcon'
-
 export type PillarId =
   | 'consent'
   | 'sensitivity'
@@ -21,9 +19,6 @@ export interface Pillar {
   name: string
   short: string
   summary: string
-  icon: ClayIconName
-  /** Card colour role, mapped to tokens in CSS. */
-  tone: 'orange' | 'peri' | 'pink' | 'mint' | 'lav' | 'butter' | 'coral' | 'sky'
   items: ChecklistItem[]
 }
 
@@ -33,8 +28,6 @@ export const pillars: Pillar[] = [
     name: 'Consent & Ownership',
     short: 'Consent',
     summary: 'Nothing goes online without the knowledge holder saying yes, and the community can always take it back.',
-    icon: 'handshake',
-    tone: 'orange',
     items: [
       {
         id: 'consent-1',
@@ -68,8 +61,6 @@ export const pillars: Pillar[] = [
     name: 'Sensitivity Levels',
     short: 'Sensitivity',
     summary: 'Every item is tagged Public, Community-only or Sacred, and sacred items are never public.',
-    icon: 'traffic',
-    tone: 'peri',
     items: [
       {
         id: 'sens-1',
@@ -103,8 +94,6 @@ export const pillars: Pillar[] = [
     name: 'Personal Privacy',
     short: 'Privacy',
     summary: 'Strip location data, blur faces when needed, and never publish where people live.',
-    icon: 'eye',
-    tone: 'pink',
     items: [
       {
         id: 'priv-1',
@@ -138,8 +127,6 @@ export const pillars: Pillar[] = [
     name: 'Access Control',
     short: 'Access',
     summary: 'Strong unique passwords, 2FA on every admin, and the least access each role needs.',
-    icon: 'key',
-    tone: 'mint',
     items: [
       {
         id: 'acc-1',
@@ -173,8 +160,6 @@ export const pillars: Pillar[] = [
     name: 'Platform Security',
     short: 'Platform',
     summary: 'HTTPS everywhere, timely updates, and backups that follow the 3-2-1 rule.',
-    icon: 'server',
-    tone: 'lav',
     items: [
       {
         id: 'plat-1',
@@ -208,8 +193,6 @@ export const pillars: Pillar[] = [
     name: 'Attribution & Licensing',
     short: 'Attribution',
     summary: 'Credit the community and the people on every item, with a clear licence and TK Labels.',
-    icon: 'tag',
-    tone: 'butter',
     items: [
       {
         id: 'attr-1',
@@ -238,8 +221,6 @@ export const pillars: Pillar[] = [
     name: 'Misuse Prevention',
     short: 'Misuse',
     summary: 'Watermark, block bulk downloads and AI scrapers, and watch for your content elsewhere.',
-    icon: 'shield',
-    tone: 'coral',
     items: [
       {
         id: 'mis-1',
@@ -268,8 +249,6 @@ export const pillars: Pillar[] = [
     name: 'Incident Response',
     short: 'Incidents',
     summary: 'A written takedown process, named contacts, and clear timelines for leaks and complaints.',
-    icon: 'siren',
-    tone: 'sky',
     items: [
       {
         id: 'inc-1',

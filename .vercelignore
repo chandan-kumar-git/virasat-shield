@@ -4,8 +4,10 @@
 !.env.example
 !.env.android
 .history
-android
+/android
 node_modules
 _local
-docs
+/docs
 release
+/v1
+/tests
